@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti, mi Chinita hermosa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Foto a la izquierda -->
+        <div class="photo">
+            <img src="Melisa.jpeg" alt="Mi Chinita">
+        </div>
+
+        <!-- Texto y botones al centro -->
+        <div class="content">
+            <h1>Para ti</h1>
+            <h1>Mi Chinita hermosa</h1>
+            <div class="buttons">
+                <button onclick="showFlowers('girasoles')">Girasoles</button>
+                <button onclick="showFlowers('tulipanes')">Tulipanes</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ventana modal para mostrar flores -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="flowersContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
